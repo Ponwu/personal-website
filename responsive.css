@@ -1,0 +1,122 @@
+@media (min-width: 1600px) {
+  .page {
+    max-width: 80rem;
+  }
+
+  .about-layout figure {
+    width: 20rem;
+  }
+
+  #welcome .name {
+    font-size: 9rem;
+  }
+
+  .tile {
+    min-height: 11rem;
+  }
+}
+
+@media (min-width: 2400px) {
+  html {
+    font-size: 15px;
+  }
+}
+
+@media (min-width: 3600px) {
+  html {
+    font-size: 22px;
+  }
+}
+
+@media (max-width: 1000px) {
+  .explorer {
+    width: 12rem;
+  }
+
+  #welcome .name {
+    font-size: 5.5rem;
+  }
+}
+
+@media (max-width: 700px) {
+  html {
+    font-size: 14px;
+  }
+
+  .activity,
+  .explorer,
+  .menu,
+  .statusbar > p,
+  main::before {
+    display: none;
+  }
+
+  body:not(:has(.tab[open])) .explorer {
+    display: block;
+    width: 100%;
+  }
+
+  body:not(:has(.tab[open])) .explorer a[href] {
+    padding-block: 0.5rem;
+    background-color: transparent !important;
+  }
+
+  body:not(:has(.tab[open])) .editor {
+    display: none;
+  }
+
+  .titlebar h1 {
+    text-align: left;
+  }
+
+  .tabs {
+    overflow-x: auto;
+  }
+
+  .tab {
+    flex: none;
+  }
+
+  .terminal {
+    height: auto;
+    min-height: 7rem;
+    padding-bottom: 0.8rem;
+  }
+
+  .page,
+  #welcome {
+    padding: 0.5rem 1.2rem 2rem;
+    font-size: 1.1rem;
+  }
+
+  .page h2 {
+    font-size: 2.2rem;
+  }
+
+  #welcome .name {
+    font-size: 4.5rem;
+  }
+
+  .tiles {
+    grid-template-columns: 1fr;
+  }
+
+  .tile {
+    min-height: 6rem;
+  }
+
+  .about-layout {
+    flex-direction: column;
+    gap: 1.5rem;
+  }
+
+  .about-layout figure {
+    width: 100%;
+  }
+}
+
+@media (max-height: 500px) {
+  .terminal {
+    display: none;
+  }
+}

@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kyle | Personal Website</title>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Literata&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="pages.css">
+  <link rel="stylesheet" href="responsive.css">
+</head>
+<body>
+
+  <header class="titlebar">
+    <span class="menu">File &nbsp; Edit &nbsp; Selection &nbsp; View &nbsp; Go &nbsp; Run &nbsp; Terminal &nbsp; Help</span>
+    <h1>kyle - website</h1>
+  </header>
+
+  <div class="workspace">
+
+    <div class="activity" aria-hidden="true">
+      <img class="on" src="icons/explorer.png" alt="">
+      <img src="icons/search.png" alt="">
+      <img src="icons/source.png" alt="">
+      <img src="icons/debug.png" alt="">
+    </div>
+
+    <nav class="explorer" aria-label="Files">
+      <h2>Explorer</h2>
+      <details open>
+        <summary>website</summary>
+        <ul>
+          <li><a href="#welcome-tab">welcome.html</a></li>
+          <li><a href="#about-tab">about.md</a></li>
+          <li><a href="#education-tab">education.md</a></li>
+          <li><a href="#skills-tab">skills.md</a></li>
+          <li><a href="#projects-tab">projects.md</a></li>
+          <li><a href="#certifications-tab">certifications.md</a></li>
+          <li><a href="#contact-tab">contact.md</a></li>
+        </ul>
+      </details>
+    </nav>
+
+    <div class="editor">
+
+      <nav class="tabs" aria-label="Open files">
+        <details class="tab tab-welcome" open>
+          <summary><a class="name" href="#welcome-tab">welcome.html</a><span class="x" title="Close"></span></summary>
+          <i id="welcome-tab"></i>
+        </details>
+        <details class="tab tab-about">
+          <summary><a class="name" href="#about-tab">about.md</a><span class="x" title="Close"></span></summary>
+          <i id="about-tab"></i>
+        </details>
+        <details class="tab tab-education">
+          <summary><a class="name" href="#education-tab">education.md</a><span class="x" title="Close"></span></summary>
+          <i id="education-tab"></i>
+        </details>
+        <details class="tab tab-skills">
+          <summary><a class="name" href="#skills-tab">skills.md</a><span class="x" title="Close"></span></summary>
+          <i id="skills-tab"></i>
+        </details>
+        <details class="tab tab-projects">
+          <summary><a class="name" href="#projects-tab">projects.md</a><span class="x" title="Close"></span></summary>
+          <i id="projects-tab"></i>
+        </details>
+        <details class="tab tab-certifications">
+          <summary><a class="name" href="#certifications-tab">certifications.md</a><span class="x" title="Close"></span></summary>
+          <i id="certifications-tab"></i>
+        </details>
+        <details class="tab tab-contact">
+          <summary><a class="name" href="#contact-tab">contact.md</a><span class="x" title="Close"></span></summary>
+          <i id="contact-tab"></i>
+        </details>
+      </nav>
+
+      <main>
+
+        <section id="welcome" class="page">
+          <p class="crumb">website &gt; welcome.html</p>
+          <p class="hello">// Hi, I'm</p>
+          <h2 class="name">Kyle</h2>
+          <p class="sub">Computer science student.</p>
+          <div class="tiles">
+            <a class="tile" href="#about-tab"><span class="file">about.md</span><span class="big">About</span><span class="go">&rarr;</span></a>
+            <a class="tile" href="#education-tab"><span class="file">education.md</span><span class="big">Education</span><span class="go">&rarr;</span></a>
+            <a class="tile" href="#skills-tab"><span class="file">skills.md</span><span class="big">Skills</span><span class="go">&rarr;</span></a>
+            <a class="tile" href="#projects-tab"><span class="file">projects.md</span><span class="big">Projects</span><span class="go">&rarr;</span></a>
+            <a class="tile" href="#certifications-tab"><span class="file">certifications.md</span><span class="big">Certifications</span><span class="go">&rarr;</span></a>
+            <a class="tile" href="#contact-tab"><span class="file">contact.md</span><span class="big">Contact</span><span class="go">&rarr;</span></a>
+          </div>
+        </section>
+
+        <section id="about" class="page">
+          <p class="crumb">website &gt; about.md</p>
+          <div class="about-layout">
+            <div class="text">
+              <h2>About me</h2>
+              <p>I'm a computer science student at CIIT.</p>
+              <p>My interest in computers started with gaming. Over time, I became more interested in building things myself, which led me to Computer Science, where I'm now practicing web development. I'm familiar with HTML, CSS, PHP, Java, and JavaScript, and I also do video editing and graphic design.</p>
+              <p>I'm still learning, but I already enjoy building things. This website is one of my first projects.</p>
+            </div>
+            <figure>
+              <img src="icons/Photo.png" alt="Photo of Kyle">
+              <figcaption>photo.png</figcaption>
+            </figure>
+          </div>
+          <a class="back" href="#welcome-tab">&larr; Back to welcome</a>
+        </section>
+
+        <section id="education" class="page">
+          <p class="crumb">website &gt; education.md</p>
+          <h2>Education</h2>
+          <div class="cards">
+            <article>
+              <h3>Senior High School</h3>
+              <p class="org">La Salle College of Antipolo (LSCA)</p>
+              <p class="when">2024 to 2026</p>
+            </article>
+            <article>
+              <h3>Bachelor of Science in Computer Science</h3>
+              <p class="org">College of Innovation and Integrated Technology (CIIT)</p>
+              <p class="when">2026 to present</p>
+            </article>
+          </div>
+          <a class="back" href="#welcome-tab">&larr; Back to welcome</a>
+        </section>
+
+        <section id="skills" class="page">
+          <p class="crumb">website &gt; skills.md</p>
+          <h2>Skills</h2>
+          <div class="cards">
+            <article>
+              <h3>Coding</h3>
+              <ul class="chips">
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>PHP</li>
+                <li>Java</li>
+                <li>JavaScript</li>
+              </ul>
+            </article>
+            <article>
+              <h3>Editing and Design</h3>
+              <ul class="chips">
+                <li>Video editing</li>
+                <li>Graphic design</li>
+                <li>Photo editing</li>
+              </ul>
+            </article>
+            <article>
+              <h3>Coding Tools</h3>
+              <ul class="chips">
+                <li>VS Code</li>
+                <li>Git</li>
+                <li>GitHub</li>
+                <li>XAMPP</li>
+                <li>NetBeans</li>
+              </ul>
+            </article>
+            <article>
+              <h3>Editing Tools</h3>
+              <ul class="chips">
+                <li>Adobe Photoshop</li>
+                <li>Adobe Premiere</li>
+                <li>Adobe After Effects</li>
+                <li>DaVinci Resolve</li>
+                <li>CapCut</li>
+                <li>OBS Studio</li>
+                <li>Canva</li>
+              </ul>
+            </article>
+          </div>
+          <a class="back" href="#welcome-tab">&larr; Back to welcome</a>
+        </section>
+
+        <section id="projects" class="page">
+          <p class="crumb">website &gt; projects.md</p>
+          <h2>Projects</h2>
+          <article>
+            <h3>This website</h3>
+            <p>An IDE-style personal website made with only HTML and CSS.</p>
+          </article>
+          <a class="back" href="#welcome-tab">&larr; Back to welcome</a>
+        </section>
+
+        <section id="certifications" class="page">
+          <p class="crumb">website &gt; certifications.md</p>
+          <h2>Certifications</h2>
+          <div class="cards">
+            <article>
+              <h3>Microsoft Office Specialist: PowerPoint Associate</h3>
+              <p class="org">Microsoft</p>
+              <p class="when">March 11, 2025</p>
+            </article>
+            <article>
+              <h3>Microsoft Office Specialist: Excel Associate</h3>
+              <p class="org">Microsoft</p>
+              <p class="when">September 30, 2025</p>
+            </article>
+            <article>
+              <h3>Visual Graphic Design NC III</h3>
+              <p class="org">TESDA</p>
+              <p class="when">April 4, 2025</p>
+            </article>
+            <article>
+              <h3>Animation NC II</h3>
+              <p class="org">TESDA</p>
+              <p class="when">December 9, 2025</p>
+            </article>
+          </div>
+          <a class="back" href="#welcome-tab">&larr; Back to welcome</a>
+        </section>
+
+        <section id="contact" class="page">
+          <p class="crumb">website &gt; contact.md</p>
+          <h2>Contact</h2>
+          <p>I'm open to projects, collaborations, and learning opportunities. Feel free to reach out.</p>
+          <div class="apps">
+            <a class="app" href="https://mail.google.com/mail/?view=cm&amp;to=kylejermyfsantos12@gmail.com" target="_blank" rel="noopener"><span class="icon gmail"><img src="icons/gmail.svg" alt=""></span>Gmail</a>
+            <a class="app" href="https://github.com/Ponwu" target="_blank" rel="noopener"><span class="icon github"><img src="icons/github.svg" alt=""></span>GitHub</a>
+            <a class="app" href="https://www.linkedin.com/in/kyle-jermy-santos-3113b6444/" target="_blank" rel="noopener"><span class="icon linkedin"><img src="icons/linkedin.svg" alt=""></span>LinkedIn</a>
+          </div>
+          <a class="back" href="#welcome-tab">&larr; Back to welcome</a>
+        </section>
+
+      </main>
+
+      <section class="terminal" aria-label="Terminal">
+        <div class="panel-tabs">
+          <span>Problems</span>
+          <span>Output</span>
+          <span>Debug Console</span>
+          <span class="on">Terminal</span>
+          <span>Ports</span>
+        </div>
+        <p>PS C:\Users\Kyle\Documents&gt; npm start</p>
+        <p class="out">&gt; website@1.0.0 start</p>
+        <p>PS C:\Users\Kyle\Documents&gt; <span class="cursor"></span></p>
+      </section>
+
+    </div>
+  </div>
+
+  <footer class="statusbar">
+    <div class="left">
+      <span class="remote">&gt;&lt;</span>
+      <p>&copy; Kyle. All rights reserved.</p>
+    </div>
+    <p>Ln 1, Col 1 &nbsp;&nbsp; UTF-8 &nbsp;&nbsp; HTML</p>
+  </footer>
+
+</body>
+</html>
