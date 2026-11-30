@@ -215,7 +215,7 @@ main::before {
   align-self: flex-start;
   flex: none;
   width: 3.4rem;
-  height: 100%;
+  height: calc(100% - 0.6rem);
   padding: 0.6rem 0.9rem 0 0;
   overflow: hidden;
   border-right: 1px solid var(--line);
